@@ -1,0 +1,30 @@
+﻿namespace TranspilerCore.Lexing
+{
+    public enum CharClass
+    {
+        Letter,
+        Digit,
+        Underscore,
+        Whitespace,
+        Dot,
+        Equal,
+        Bang,       
+        Less,       
+        Greater,    
+        Plus,       
+        Minus,      
+        Star,       
+        Slash,      
+        Percent,    
+        Ampersand,   
+        Pipe,       
+        LParen,     
+        RParen,     
+        LBrace,     
+        RBrace,     
+        Semicolon,  
+        Comma,      
+        Other,
+        Eof
+    }
+}
